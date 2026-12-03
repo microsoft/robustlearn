@@ -1,6 +1,6 @@
 clip==1.0
 numpy==1.22.0
-opencv-python==4.5.4.60
+opencv-python==4.8.1.78
 openpyxl==3.0.5
 Pillow==9.3.0
 scikit-image==0.17.2
