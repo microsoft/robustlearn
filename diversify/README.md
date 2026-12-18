@@ -33,11 +33,11 @@ The bracelet is equipped with eight sensors equally spaced around the forearm th
 Data of 36 subjects are collected while they performed series of static hand gestures and the number of instances is 40, 000 − 50, 000 recordings in each column. 
 It contains 7 classes and we select 6 common classes for our experiments. 
 We randomly divide 36 subjects into four domains (i.e., 0, 1, 2, 3) without overlapping and each domain contains data of 9 persons.
-The processed EMG dataset can be downloaded at [dataset link](https://wjdcloud.blob.core.windows.net/dataset/diversity_emg.zip):
+The processed EMG dataset can be downloaded at [dataset link](https://huggingface.co/datasets/AIFrontierLab/HAROODdata/blob/main/data.tar.gz):
 
 ```
-wget https://wjdcloud.blob.core.windows.net/dataset/diversity_emg.zip
-unzip diversity_emg.zip && mv emg data/
+wget -O data.tar.gz https://huggingface.co/datasets/AIFrontierLab/HAROODdata/resolve/main/data.tar.gz
+tar -xzf data.tar.gz
 ```
 
 ## How to run
